@@ -3569,3 +3569,204 @@ section[id$="-guide"] > .container + .container { margin-top: clamp(2rem, 1.5rem
   .footer_grid { grid-template-columns: 12.5rem minmax(0, 3fr) minmax(0, 2fr); }
   .footer_link { white-space: nowrap; }
 }
+
+/* Second pass (10 December 2026): a picture on every related card, an offer
+   in every section, the price table beside its price-sheet preview, the map
+   links under the map, and tap targets of 44px on phones. */
+
+/* A heading with its offer: side by side from 768px; on a phone the offer
+   follows the cards. */
+.sx-headrow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "head" "list" "cta";
+  row-gap: 1.5rem;
+}
+.sx-headrow_head { grid-area: head; min-width: 0; }
+.sx-headrow_head > :last-child { margin-bottom: 0; }
+.sx-headrow > .sx-rel,
+.sx-headrow > .sx-guide { grid-area: list; }
+.sx-headrow > .sx-cta { grid-area: cta; margin-top: 0; }
+@media (min-width: 768px) {
+  .sx-headrow {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "head cta" "list list";
+    column-gap: 2rem;
+    row-gap: 1.75rem;
+    align-items: end;
+  }
+  .sx-headrow > .sx-cta { justify-content: flex-end; }
+}
+
+/* Picture cards: three across from 992px (six or eighteen cards fill their
+   rows); a block of eight goes four across. Each card's picture has the
+   same shape, and the cards of a row the same height. */
+.sx-guide > li { display: flex; flex-direction: column; }
+.sx-guide .sx-relimg { flex: none; }
+@media (max-width: 599px) {
+  .sx-guide > li { display: grid; }
+}
+@media (min-width: 1200px) {
+  .sx-guide { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 992px) {
+  .sx-guide.is-four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* The price table with its price-sheet preview beside it (on the right from
+   992px; above the table on a phone). A single column on a phone never grows
+   past the screen for a wide table: the table scrolls inside it instead. */
+@media (max-width: 991px) {
+  .sx-side,
+  .sx-split { grid-template-columns: minmax(0, 1fr); }
+}
+@media (min-width: 992px) {
+  .sx-side.is-flip { grid-template-columns: minmax(0, 1fr) minmax(0, 22rem); }
+  .sx-side.is-flip > .sx-aside { order: 2; }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+  .sx-prices .table_cell,
+  .sx-prices .table_header { padding-left: .75rem; padding-right: .75rem; }
+}
+
+/* Table cells: labels, headings and price-table cells break only between
+   words ("On request" and "Completion" stay whole); value cells may still
+   break a long registration number, so the table fits a phone screen. */
+.table_component td,
+.table_component th { overflow-wrap: anywhere; }
+.table_component td:first-child,
+.table_component th:first-child,
+.table_component thead th,
+.table_component:has(.button) td,
+.table_component:has(.button) th { overflow-wrap: break-word; }
+.table_cell .button { white-space: nowrap; }
+@media screen and (max-width: 479px) {
+  .table_cell .button { white-space: normal; }
+}
+
+/* The map's links sit under it, so they still work once the map is shown. */
+.sx-map_links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: .85rem;
+}
+.sx-map_links > .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 13rem;
+  min-height: 2.75rem;
+  margin: 0;
+}
+.sx-map_btns > .button { min-height: 2.75rem; display: inline-flex; align-items: center; }
+
+/* Tap targets on phones: footer links and the footer logo at least 44px tall. */
+@media (max-width: 767px) {
+  .footer_link { padding-top: .85rem; padding-bottom: .85rem; }
+  .footer_logo-link { min-height: 2.75rem; }
+}
+@media (min-width: 992px) {
+  .sx-prices { align-items: center; }
+  .sx-prices > .sx-aside { position: static; }
+}
+.sx-prices .sx-aside_media { margin-top: 0; }
+
+/* Phones: the price table's type and price stay on one line each, and its
+   button keeps "Get price" together on the first line. */
+@media screen and (max-width: 479px) {
+  .table_component:has(.button) .table_cell:first-child,
+  .table_component:has(.button) .table_cell:nth-child(3) { white-space: nowrap; }
+  .table_component:has(.button) .table_cell .button.is-small { min-width: 6.25rem; }
+  .table_component:has(.button) .table_cell,
+  .table_component:has(.button) .table_header { padding-left: .4rem; padding-right: .4rem; }
+}
+
+/* Tablets (768 to 991px): text and picture side by side, as on a computer,
+   with a narrower picture column; a block holding a table stays stacked. */
+@media (min-width: 768px) and (max-width: 991px) {
+  .sx-split:not(:has(table)) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 17rem);
+    column-gap: 2rem;
+    align-items: center;
+  }
+  .sx-split.is-flip:not(:has(table)) { grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); }
+  .sx-split:not(:has(table)) > .sx-media { order: 0; }
+  .sx-split.is-flip:not(:has(table)) > .sx-media { order: -1; }
+  .sx-side:not(:has(table)) {
+    grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+    column-gap: 2rem;
+    align-items: start;
+  }
+  .sx-side:not(:has(table)) > .sx-aside { position: sticky; top: 6rem; }
+  .sx-fig img { aspect-ratio: 4 / 3; }
+}
+
+/* The thumbnail strip: two across on a tablet, so four pictures fill two rows. */
+@media (min-width: 480px) and (max-width: 991px) {
+  .thumb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.section > .container > p { max-width: 52rem; }
+
+/* A page's first block keeps its picture at the top, beside the heading, so
+   the first screen shows it (a long fact list no longer pushes it down). */
+@media (min-width: 768px) {
+  .sx-split.is-lead { align-items: start; }
+  .sx-split.is-lead > .sx-media { position: sticky; top: 6rem; }
+}
+/* Space between an offer button and the fact list under it. */
+.sx-body > .button-group + div:not([class^="spacer"]) { margin-top: 2rem; }
+
+/* The amenities band is black under its picture: its amenity list, note and
+   outline button are light, as the heading and intro are. */
+#amenities.has-backdrop .sx-after li,
+#amenities.has-backdrop .sx-main > .rich-text li {
+  position: relative;
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, .16);
+  padding: .6rem 0 .6rem 1.3rem;
+}
+#amenities.has-backdrop .sx-after li:before,
+#amenities.has-backdrop .sx-main > .rich-text li:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 1.1rem;
+  width: .4rem;
+  height: .4rem;
+  background: var(--riv-gold);
+}
+/* Newspaper columns, so 13 amenities split 7 and 6, or 5, 4 and 4, with no
+   lone item on a last row. */
+#amenities.has-backdrop .sx-after ul,
+#amenities.has-backdrop .sx-main > .rich-text ul {
+  display: block;
+  columns: 2;
+  column-gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#amenities.has-backdrop .sx-after li,
+#amenities.has-backdrop .sx-main > .rich-text li { break-inside: avoid; }
+@media (min-width: 992px) {
+  #amenities.has-backdrop .sx-after ul,
+  #amenities.has-backdrop .sx-main > .rich-text ul { columns: 3; }
+}
+@media (max-width: 479px) {
+  #amenities.has-backdrop .sx-after ul,
+  #amenities.has-backdrop .sx-main > .rich-text ul { column-gap: 1rem; }
+  #amenities.has-backdrop .sx-after li,
+  #amenities.has-backdrop .sx-main > .rich-text li { font-size: .92rem; }
+}
+#amenities.has-backdrop .sx-note,
+#amenities.has-backdrop .text-size-regular:not(li) { color: rgba(255, 255, 255, .82); }
+#amenities.has-backdrop .sx-ghost.sx-ghost { background: transparent; color: #fff; border-color: rgba(255, 255, 255, .85); }
+#amenities.has-backdrop .sx-ghost.sx-ghost:hover { background: #fff; color: #000; }
+#amenities.has-backdrop .page-date,
+#amenities.has-backdrop .sx-main > .text-size-tiny { color: rgba(255, 255, 255, .78); }
+
+/* Tablet: the price-sheet preview above the price table keeps its own size. */
+@media (min-width: 600px) and (max-width: 991px) {
+  .sx-prices .sx-aside_media { max-width: 30rem; }
+}
