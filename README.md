@@ -1,14 +1,15 @@
 # Sobha Chikkagubbi
 
-Static website for Sobha Chikkagubbi, a pre-launch mixed-use township by Sobha near Hennur
-Road, North-East Bengaluru. Built on the Ira Moonglade Webflow
+Static website for Sobha Chikkagubbi (registered with K-RERA as Sobha Parqcity), a
+Sobha apartment township off Hennur Main Road, North Bengaluru, launching December 2026. Built on the Ira Moonglade Webflow
 template, served from Cloudflare Workers, with lead capture to KV plus email,
 Telegram and the shared Google Sheet.
 
 ## Read before editing
 
-> **Built against `CLAUDE.md`**, the standing microsite checklist: no RERA wording
-> anywhere, no source attribution, Sobha's palette and type (self-hosted under
+> **Built against `CLAUDE.md`**, the standing microsite checklist: RERA only as the
+> portal-checked number (Phase 1, Wings 16 to 19: PRM/KA/RERA/1251/446/PR/091226/009161,
+> rera.karnataka.gov.in) in the overview facts, every footer, the FAQs and the JSON-LD, no source attribution, Sobha's palette and type (self-hosted under
 > `site/fonts/`), the "S" monogram instead of the builder's logo, the hidden
 > `Project Name` and `lead_source` fields on every form, the 5-second pop-up and offer buttons, and
 > no em dashes anywhere in the copy (the build fails if one appears).
@@ -20,10 +21,9 @@ Telegram and the shared Google Sheet.
 > microsites.
 >
 > **Every picture is Sobha Chikkagubbi's presentation imagery**: the towers, arrival,
-> clubhouse, gardens, a living room, the sports court and the towers at dusk, the
-> aerial master plan, the 3D layouts of the nine home types (captioned as
-> indicative) and the amenity illustrations. Replace them with Sobha's own pictures
-> and plans when they are released.
+> clubhouse, gardens, a living room, the sports court and the towers at dusk, and the
+> amenity illustrations. The pre-registration aerial plan and 3D unit layouts were taken
+> off; add the registered master plan and unit plans when they are released at launch.
 >
 > **THE DOMAIN.** The site is live at `sobhachikkagubbi.com` (developer + project
 > name, as the checklist asks for a named project), a custom domain on the
@@ -245,8 +245,8 @@ The row's Page URL column is the full URL (`https://sobhachikkagubbi.com/price`)
 which is how the shared sheet tells this site from the others. Every row also
 names the project, the same whatever page or form the lead came from: Project
 Name `Sobha Chikkagubbi`, City `Bangalore`, Project Zone `North Bangalore`, Project
-Status `Pre Launch`, Project Type `1, 2, 3 & 4 BHK Apartments` and Project Location
-`Chikkagubbi, Hennur Road` (`SHEET_PROJECT` in `worker/index.js`). Lead City is the visitor's
+Status `RERA registered, upcoming`, Project Type `1, 2, 3 & 4 BHK Apartments` and Project Location
+`Chikkagubbi, off Hennur Main Road` (`SHEET_PROJECT` in `worker/index.js`). Lead City is the visitor's
 city, as Cloudflare places them from their IP address: a guide, not an
 address. Keep **assetz-mizu-ki** deployed under that
 name: if it is ever renamed or deleted, leads here are still stored, emailed
@@ -415,3 +415,12 @@ A second and third bot can be added as `TELEGRAM_BOT_TOKEN_2` /
 `TELEGRAM_CHAT_IDS_2` and `_3`; each posts to its own chats. Every message has
 a `Zone:` line, from the forms' hidden `Zone` field. Leads still reach e-mail,
 KV and the Google Sheet whether or not Telegram is set up.
+
+## Freshness
+
+Every page shows "Published … · updated …" under its H1, and the same dates are in
+its JSON-LD WebPage node and `sitemap.xml`. `node tools/freshen.mjs` moves the
+updated date (state in `tools/freshness.json`); `.github/workflows/freshen.yml`
+runs it daily and acts every 3 days. `node tools/freshen.mjs --check` must pass
+before every push. After each refresh, request indexing for the home page in
+Search Console and resubmit `sitemap.xml`.

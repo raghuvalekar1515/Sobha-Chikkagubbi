@@ -500,9 +500,9 @@ const SHEET_PROJECT = {
      North tab and the lead reaches the North group. Chikkagubbi, off Hennur
      Road, is North, as on the other Hennur Road sites. */
   zone: "North Bangalore",
-  status: "Pre Launch",
+  status: "RERA registered, upcoming",
   type: "1, 2, 3 & 4 BHK Apartments",
-  location: "Chikkagubbi, Hennur Road"
+  location: "Chikkagubbi, off Hennur Main Road"
 };
 
 /**

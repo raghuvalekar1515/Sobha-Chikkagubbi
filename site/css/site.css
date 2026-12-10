@@ -3433,3 +3433,31 @@ strong,
   position: absolute;
   inset: 0;
 }
+
+/* Long unbroken strings (the RERA number) wrap instead of widening narrow screens. */
+p, li, dd, dt, td, th, .site-footer, .footer { overflow-wrap: break-word; }
+/* break-word does not lower an element's min-content width, so grid and flex
+   columns still widened; anywhere does, and breaks only what cannot fit. */
+@supports (overflow-wrap: anywhere) {
+  p, li, dd, dt, td, th, .site-footer, .footer { overflow-wrap: anywhere; }
+}
+
+/* Page dates under each H1, and the home link that opens each intro. */
+.page-date {
+  margin: .75rem 0 0;
+  font-size: .875rem;
+  line-height: 1.5;
+  color: #5c5c5c;
+}
+.hero-section .page-date { color: rgba(255, 255, 255, .78); }
+a.home-link {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+/* On narrow phones the menu button shrinks below the icon's 48px, and the icon
+   ran 1px past the screen edge; keep it inside its button. */
+.nav_menu-button .menu-icon { max-width: 100%; }
+.plan-grid.is-renders .plan-sheet img { aspect-ratio: 4 / 3; object-fit: cover; outline: 0; background: none; }
