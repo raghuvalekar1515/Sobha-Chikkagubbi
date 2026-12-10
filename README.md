@@ -1,11 +1,16 @@
-# Sobha Chikkagubbi
+# Sobha Parq City
 
-Static website for Sobha Chikkagubbi (registered with K-RERA as Sobha Parqcity), a
+Static website for Sobha Parq City (registered with K-RERA as Sobha Parqcity), a
 Sobha apartment township off Hennur Main Road, North Bengaluru, launching December 2026. Built on the Ira Moonglade Webflow
 template, served from Cloudflare Workers, with lead capture to KV plus email,
 Telegram and the shared Google Sheet.
 
 ## Read before editing
+
+> **THE NAME.** Since 10 December 2026 every page presents the project as Sobha Parq City
+> (K-RERA spelling Sobha Parqcity); it was Sobha Chikkagubbi before. The old name stays only
+> in the JSON-LD `alternateName`, the home page keywords and one "sometimes searched as" line
+> on the home and overview pages. Chikkagubbi remains the village name in the address.
 
 > **Built against `CLAUDE.md`**, the standing microsite checklist: RERA only as the
 > portal-checked number (Phase 1, Wings 16 to 19: PRM/KA/RERA/1251/446/PR/091226/009161,
@@ -20,7 +25,7 @@ Telegram and the shared Google Sheet.
 > under black. Pages, forms, the pop-up and every feature are the same as the other
 > microsites.
 >
-> **Every picture is Sobha Chikkagubbi's presentation imagery**: the towers, arrival,
+> **Every picture is Sobha Parq City's presentation imagery**: the towers, arrival,
 > clubhouse, gardens, a living room, the sports court and the towers at dusk, and the
 > amenity illustrations. The pre-registration aerial plan and 3D unit layouts were taken
 > off; add the registered master plan and unit plans when they are released at launch.
@@ -124,7 +129,7 @@ Each contact form carries two hidden fields as its first children:
 
 ```html
 <input type="hidden" name="lead_source" value="BP MS Lead">
-<input type="hidden" name="Project Name" value="Sobha Chikkagubbi">
+<input type="hidden" name="Project Name" value="Sobha Parq City">
 ```
 
 `form-handler.js` sends the second as the lead's project (the Worker prints it as a
@@ -244,7 +249,7 @@ account, which holds them and writes the row. `/api/lead/status` reports
 The row's Page URL column is the full URL (`https://sobhachikkagubbi.com/price`),
 which is how the shared sheet tells this site from the others. Every row also
 names the project, the same whatever page or form the lead came from: Project
-Name `Sobha Chikkagubbi`, City `Bangalore`, Project Zone `North Bangalore`, Project
+Name `Sobha Parq City`, City `Bangalore`, Project Zone `North Bangalore`, Project
 Status `RERA registered, upcoming`, Project Type `1, 2, 3 & 4 BHK Apartments` and Project Location
 `Chikkagubbi, off Hennur Main Road` (`SHEET_PROJECT` in `worker/index.js`). Lead City is the visitor's
 city, as Cloudflare places them from their IP address: a guide, not an
