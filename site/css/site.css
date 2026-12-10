@@ -3461,3 +3461,111 @@ a.home-link {
    ran 1px past the screen edge; keep it inside its button. */
 .nav_menu-button .menu-icon { max-width: 100%; }
 .plan-grid.is-renders .plan-sheet img { aspect-ratio: 4 / 3; object-fit: cover; outline: 0; background: none; }
+
+/* Breadcrumbs above each page's heading. */
+.sx-crumbs {
+  margin: 0 0 1.25rem;
+  font-size: .875rem;
+  line-height: 1.4;
+  color: var(--sx-ink-2);
+}
+.sx-crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sx-crumbs li + li::before {
+  content: "/";
+  margin-right: .5rem;
+  color: var(--sx-ink-2);
+}
+.sx-crumbs a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+.contact_heading + .sx-crumbs,
+.contact_component .sx-crumbs { margin-bottom: .75rem; }
+
+/* Related pages and the home guide: cards, one link each. */
+.sx-rel,
+.sx-guide {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sx-rel > li,
+.sx-guide > li {
+  position: relative;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--sx-rule);
+  border-radius: .5rem;
+  background: #fff;
+}
+.sx-rel_title {
+  margin: 0 0 .35rem;
+  font-size: 1.05rem;
+  line-height: 1.3;
+}
+.sx-rel_title a {
+  color: var(--sx-ink);
+  text-decoration: none;
+}
+.sx-rel_title a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.sx-rel > li:hover .sx-rel_title a,
+.sx-guide > li:hover .sx-rel_title a { color: var(--sx-brand); text-decoration: underline; }
+.sx-rel > li p,
+.sx-guide > li p {
+  margin: 0;
+  font-size: .95rem;
+  line-height: 1.45;
+  color: var(--sx-ink-2);
+}
+.sx-guide > li { padding: .75rem .75rem 1rem; }
+@media (max-width: 599px) {
+  .sx-guide > li {
+    display: grid;
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    column-gap: .85rem;
+    align-items: start;
+  }
+  .sx-guide .sx-relimg {
+    grid-row: span 2;
+    margin: 0;
+    aspect-ratio: 1 / 1;
+  }
+}
+@media (min-width: 600px) {
+  .sx-rel, .sx-guide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 992px) {
+  .sx-rel { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .sx-guide { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+}
+@media (min-width: 1200px) {
+  .sx-guide { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* The footer lists every page: two columns. */
+.footer_link-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, max-content));
+  column-gap: 2rem;
+}
+/* Space between the blocks of a guide section, and under a table. */
+section[id$="-guide"] > .container + .container { margin-top: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
+.rich-text .table-scroll + p { margin-top: 1rem; }
+@media (min-width: 992px) {
+  .footer_grid { grid-template-columns: 12.5rem minmax(0, 3fr) minmax(0, 2fr); }
+  .footer_link { white-space: nowrap; }
+}

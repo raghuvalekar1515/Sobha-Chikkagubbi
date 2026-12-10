@@ -56,7 +56,7 @@ Prices, unit sizes and other charges come with the launch price sheet. Stamp dut
 
 ## Location
 
-Sobha Chikkagubbi spans Kannur and Chikkagubbi villages in Bidarahalli Hobli, off Hennur Main Road, Bengaluru East 560077. Bhartiya City is about 3.4 km away, Kristu Jayanti University about 4.9 km and Manyata Tech Park about 9 km, with Thanisandra and Yelahanka railway stations, Hebbal and Kempegowda International Airport all within easy reach. Distances are approximate driving distances; open the map for directions and live travel times.
+Sobha Chikkagubbi spans Kannur and Chikkagubbi villages in Bidarahalli Hobli, off Hennur Main Road, Bengaluru East 560077. Bhartiya City is about 3.4 km away, Kristu Jayanti University about 4.9 km and Manyata Tech Park about 9 km, with Thanisandra and Yelahanka railway stations, Hebbal and Kempegowda International Airport all within easy reach. All distances are approximate and by road; the map gives directions and the live travel time.
 
 | Landmark | Distance |
 | --- | --- |
@@ -93,6 +93,12 @@ Map: https://www.google.com/maps/search/?api=1&query=13.084928%2C77.661576
 - [About Sobha Limited](https://sobhachikkagubbi.com/about-builder): the developer, its history, its cities and its Bengaluru projects
 - [Sobha Chikkagubbi vs Purva Skye](https://sobhachikkagubbi.com/vs-purva-skye): a side-by-side comparison with a two-tower project on Hennur Main Road
 - [RERA](https://sobhachikkagubbi.com/rera): the RERA number of Phase 1, Wings 16 to 19, and how to check it
+- [Launch Date](https://sobhachikkagubbi.com/launch-date): the December 2026 launch, what it releases and the timeline to completion
+- [Status: Dec 2026 Update](https://sobhachikkagubbi.com/status): where the project stands this month (December 2026 update), updated monthly
+- [Brochure](https://sobhachikkagubbi.com/brochure): ask for the brochure, or the latest project details if the brochure is not out yet
+- [Investment](https://sobhachikkagubbi.com/investment): price per sq ft (on request), rental demand drivers nearby, growth drivers and risks
+- [Review](https://sobhachikkagubbi.com/review): our own pros and cons of the township, with no star ratings
+- [Site Visit](https://sobhachikkagubbi.com/site-visit): the site address, how to reach it, what to check, and weekend visits
 - [FAQs](https://sobhachikkagubbi.com/faqs): RERA, possession, homes, price, location, amenities and booking
 - [Contact](https://sobhachikkagubbi.com/contact-us): register your interest
 

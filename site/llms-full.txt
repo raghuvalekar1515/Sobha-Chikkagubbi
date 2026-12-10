@@ -56,7 +56,7 @@ Prices, unit sizes and other charges come with the launch price sheet. Stamp dut
 
 ## Location
 
-Sobha Chikkagubbi spans Kannur and Chikkagubbi villages in Bidarahalli Hobli, off Hennur Main Road, Bengaluru East 560077. Bhartiya City is about 3.4 km away, Kristu Jayanti University about 4.9 km and Manyata Tech Park about 9 km, with Thanisandra and Yelahanka railway stations, Hebbal and Kempegowda International Airport all within easy reach. Distances are approximate driving distances; open the map for directions and live travel times.
+Sobha Chikkagubbi spans Kannur and Chikkagubbi villages in Bidarahalli Hobli, off Hennur Main Road, Bengaluru East 560077. Bhartiya City is about 3.4 km away, Kristu Jayanti University about 4.9 km and Manyata Tech Park about 9 km, with Thanisandra and Yelahanka railway stations, Hebbal and Kempegowda International Airport all within easy reach. All distances are approximate and by road; the map gives directions and the live travel time.
 
 | Landmark | Distance |
 | --- | --- |
@@ -80,6 +80,15 @@ Map: https://www.google.com/maps/search/?api=1&query=13.084928%2C77.661576
 - Distances are approximate driving distances.
 - This website is operated by a channel partner and is not the official website of Sobha Limited, whose website is https://www.sobha.com.
 
+## Launch, status and site visits
+
+- Launch: December 2026, after the RERA registration of Phase 1 (Wings 16 to 19) on 9 December 2026, RERA No. PRM/KA/RERA/1251/446/PR/091226/009161, rera.karnataka.gov.in. The launch releases the price sheet, unit sizes, the payment plan and the registered unit plans.
+- Status (December 2026 update): Phase 1 registered; launch this month; inventory opens with early-bird priority selection (tentative); prices on request; model unit under process. The status page is updated at least once a month.
+- Registered completion: 30 June 2033 for Phase 1 and 30 June 2035 for Phase 4.
+- Site visits: weekdays and weekends, by day and time slot, booked through the website form. Address: Kannur and Chikkagubbi Villages, Bidarahalli Hobli, off Hennur Main Road, Bengaluru East, Karnataka 560077.
+- Investment view: price per sq ft is on request until the launch price sheet. Nearby demand drivers are Bhartiya City (about 3.4 km), Kristu Jayanti University (about 4.9 km), Manyata Tech Park (about 9 km) and the airport (about 20.9 km). Risks include the long build to 2033 and 2035 and about 3,107 similar homes in one township.
+- Review: our own pros and cons are on the review page; there are no star ratings.
+
 ## Pages
 
 - [Home](https://sobhachikkagubbi.com/): summary, key figures and the register-interest form
@@ -93,6 +102,12 @@ Map: https://www.google.com/maps/search/?api=1&query=13.084928%2C77.661576
 - [About Sobha Limited](https://sobhachikkagubbi.com/about-builder): the developer, its history, its cities and its Bengaluru projects
 - [Sobha Chikkagubbi vs Purva Skye](https://sobhachikkagubbi.com/vs-purva-skye): a side-by-side comparison with a two-tower project on Hennur Main Road
 - [RERA](https://sobhachikkagubbi.com/rera): the RERA number of Phase 1, Wings 16 to 19, and how to check it
+- [Launch Date](https://sobhachikkagubbi.com/launch-date): the December 2026 launch, what it releases and the timeline to completion
+- [Status: Dec 2026 Update](https://sobhachikkagubbi.com/status): where the project stands this month (December 2026 update), updated monthly
+- [Brochure](https://sobhachikkagubbi.com/brochure): ask for the brochure, or the latest project details if the brochure is not out yet
+- [Investment](https://sobhachikkagubbi.com/investment): price per sq ft (on request), rental demand drivers nearby, growth drivers and risks
+- [Review](https://sobhachikkagubbi.com/review): our own pros and cons of the township, with no star ratings
+- [Site Visit](https://sobhachikkagubbi.com/site-visit): the site address, how to reach it, what to check, and weekend visits
 - [FAQs](https://sobhachikkagubbi.com/faqs): RERA, possession, homes, price, location, amenities and booking
 - [Contact](https://sobhachikkagubbi.com/contact-us): register your interest
 
@@ -129,7 +144,7 @@ About 3,107 across the four phases: 207 1 BHK, 676 2 BHK, 2,008 3 BHK and 216 4 
 
 ### When is the possession of Sobha Chikkagubbi?
 
-The registered completion date of Phase 1 (Wings 16 to 19) is 30 June 2033. The later phases run on to 30 June 2035 for Phase 4. The handover date of each home is written into its agreement for sale.
+Wings 16 to 19, the first phase, are due by their registered completion date of 30 June 2033. The later phases run on to 30 June 2035 for Phase 4. The handover date of each home is written into its agreement for sale.
 
 ### Is Sobha Chikkagubbi RERA registered?
 
@@ -185,7 +200,7 @@ Because the price sheet is released with the launch in December 2026, together w
 
 ### What payment plan will Sobha Chikkagubbi offer?
 
-The payment plan comes with the price sheet at launch. Under-construction homes are commonly sold on a construction-linked plan, which asks for a booking amount, a second payment when the agreement is signed, and stage-wise instalments as the building rises. With wings of 32 to 38 floors, ask how many stages there are and whether your instalments follow the progress of your own wing.
+The payment plan is released at launch together with the price sheet. Under-construction homes are commonly sold on a construction-linked plan, which asks for a booking amount, a second payment when the agreement is signed, and stage-wise instalments as the building rises. With wings of 32 to 38 floors, ask how many stages there are and whether your instalments follow the progress of your own wing.
 
 ### Can I take a home loan for a Sobha Chikkagubbi home?
 
@@ -245,7 +260,7 @@ A swimming pool, a gymnasium, an indoor games room and a multipurpose party hall
 
 ### Are there shops inside Sobha Chikkagubbi?
 
-Yes. Retail convenience spaces are planned inside the township for daily needs, so routine errands need not mean a drive onto Hennur Main Road.
+Yes. Shops for daily needs, the retail convenience spaces, are part of the township plan, so routine errands need not mean a drive onto Hennur Main Road.
 
 ### Is there space for children to play at Sobha Chikkagubbi?
 
