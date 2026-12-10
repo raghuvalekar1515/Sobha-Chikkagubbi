@@ -3770,3 +3770,13 @@ section[id$="-guide"] > .container + .container { margin-top: clamp(2rem, 1.5rem
 @media (min-width: 600px) and (max-width: 991px) {
   .sx-prices .sx-aside_media { max-width: 30rem; }
 }
+
+/* The closing band (10 December 2026): its picture sits behind the band and
+   out of the band's grid, so the heading and its button share one row, the
+   button on the right from 768px and under the text on a phone. */
+.sx-band > picture {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  display: block;
+}
